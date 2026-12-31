@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- The newest version that .NET Framework 4.8 and .NET 8 can both use. 2.1 leaves .NET Framework out. -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+
+    <!-- The compiler is new even if the target is old, so the shared code is written in modern C#. -->
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The last EF Core that runs on .NET Framework. It moves up on the day the old application is turned off. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.32" />
+  </ItemGroup>
+
+</Project>
