@@ -16,9 +16,11 @@ The full product is private, so these are only selected parts, with names change
 
 ## No big switch
 
-Rewriting everything and switching on one day was too risky. The old system would keep changing in the meantime, and every mistake would show up on the same day.
+People use this system all day, so it couldn't be turned off and rewritten.
 
-So I put a new core under the old application and the screens move to it one by one. Both versions work on the same database.
+- **The new core went under the old application.** Both versions use it, together with the same database.
+- **Screens move one by one.** Each one gets a view instead of its procedure, a handler and a new Blazor page.
+- **The old code is deleted at the end,** when nothing uses it anymore.
 
 ```mermaid
 flowchart TB
@@ -52,4 +54,4 @@ For each screen:
 | [8. One UI](08-one-ui) | The same pages in the browser and on the phone |
 | [9. Database versions](09-database-versions) | The same changes on every database |
 
-This is code from the middle of the migration. Next come the remaining screens, then the old application is turned off, and the core moves to the current .NET.
+Next come the remaining screens, then the old application is turned off, and the core moves to the current .NET.
