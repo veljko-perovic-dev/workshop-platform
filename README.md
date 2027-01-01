@@ -20,7 +20,7 @@ People use this system all day, so it couldn't be turned off and rewritten.
 
 - **The new core went under the old application.** Both versions use it, together with the same database.
 - **Screens move one by one.** Each one gets a view instead of its procedure, a handler and a new Blazor page.
-- **The old code is deleted at the end,** when nothing uses it anymore.
+- **The old code is deleted screen by screen,** as soon as nothing uses it anymore.
 
 ```mermaid
 flowchart TB
@@ -54,4 +54,4 @@ For each screen:
 | [8. One UI](08-one-ui) | The same pages in the browser and on the phone |
 | [9. Database versions](09-database-versions) | The same changes on every database |
 
-Next come the remaining screens, then the old application is turned off, and the core moves to the current .NET.
+This is code from the middle of the migration: some screens were already new, and others still ran in the old application.
